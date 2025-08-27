@@ -15,7 +15,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+import BaseApp.views as base_app_views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('user/login_request', base_app_views.login_request),
 ]
